@@ -1,5 +1,1 @@
-
-body {
-    background-color: #39a439;
-    font-family: "Tahoma";
-}
+@import 'tailwindcss'

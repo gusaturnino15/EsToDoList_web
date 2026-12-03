@@ -8,11 +8,15 @@
     <title> {% block title %} EsToDoList {% endblock %}</title>
 </head>
 <body class="bg-slate-100 text-slate-800 min-h-screen">
-    <header class="bg-yellow-600 text-white">
+    <header class="bg-blue-900 text-white">
         <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
             <h1 class="text-xl md:text-3xl font-bold">EsToDoList</h1>
+            {% if session.login %}
+                <a href="/logout" class="text-sm underline">Sair</a>
+            {% endif %}
         </div>
     </header>
+    {% include "_mensagens.html" %}
     {% block content %}
     {% endblock %}
 </body>
